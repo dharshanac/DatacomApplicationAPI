@@ -120,42 +120,42 @@ dotnet test
 ## Next Steps (Improvements)
 - Security & Authentication
 
-   -Implement JWT authentication with refresh tokens to secure API access and enable session renewal without re-login.
+   - Implement JWT authentication with refresh tokens to secure API access and enable session renewal without re-login.
 
-   -Add API key support for service-to-service communication.
+   - Add API key support for service-to-service communication.
 
--Data & Persistence
+- Data & Persistence
 
-   -Replace the in-memory DB with a persistent relational database (SQL Server / PostgreSQL) for real-world storage.
+   - Replace the in-memory DB with a persistent relational database (SQL Server / PostgreSQL) for real-world storage.
 
-   -Introduce EF Core migrations for schema versioning and smooth deployments.
+   - Introduce EF Core migrations for schema versioning and smooth deployments.
 
-   -Seed sample data via migrations instead of code for reproducibility.
+   - Seed sample data via migrations instead of code for reproducibility.
 
--Frontend Enhancements
+- Frontend Enhancements
 
-   -Add sorting and search to the applications table for better UX.
+   - Add sorting and search to the applications table for better UX.
 
-   -Improve form validation UX with inline messages and status indicators.
+   - Improve form validation UX with inline messages and status indicators.
 
-   -Implement frontend testing (React Testing Library / Jest) to ensure UI reliability.
+   - Implement frontend testing (React Testing Library / Jest) to ensure UI reliability.
 
--Testing & Quality
+- Testing & Quality
 
-   =Add integration tests for API endpoints (with WebApplicationFactory) to complement existing unit tests.
+   = Add integration tests for API endpoints (with WebApplicationFactory) to complement existing unit tests.
 
-   -Add end-to-end tests (Playwright / Cypress) covering the full stack.
+   - Add end-to-end tests (Playwright / Cypress) covering the full stack.
 
--DevOps & Deployment
+- DevOps & Deployment
 
-   -Set up CI/CD with GitHub Actions for automated build, test, and deployment.
+   - Set up CI/CD with GitHub Actions for automated build, test, and deployment.
 
-   -Add Docker & Docker Compose for consistent local and cloud deployment.
+   - Add Docker & Docker Compose for consistent local and cloud deployment.
 
-   -Prepare Kubernetes manifests / Helm charts for scalability in production.
+   - Prepare Kubernetes manifests / Helm charts for scalability in production.
 
--Monitoring & Observability
+- Monitoring & Observability
 
-   -Integrate logging and metrics (Serilog, Application Insights, Grafana) for production health monitoring.
+   - Integrate logging and metrics (Serilog, Application Insights, Grafana) for production health monitoring.
 
-   -Add alerts and dashboards for error rates, API response times, and DB performance
+   - Add alerts and dashboards for error rates, API response times, and DB performance
