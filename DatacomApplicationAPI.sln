@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatacomApplicationAPI", "DatacomApplicationAPI\DatacomApplicationAPI.csproj", "{48D6F695-6E22-4CF6-B2FE-C03DC8312DDC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatacomApplicationAPI.Tests", "DatacomApplicationAPI.Tests\DatacomApplicationAPI.Tests.csproj", "{D6944C70-CA61-4F39-AEA6-4268E1ABE207}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48D6F695-6E22-4CF6-B2FE-C03DC8312DDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48D6F695-6E22-4CF6-B2FE-C03DC8312DDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48D6F695-6E22-4CF6-B2FE-C03DC8312DDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48D6F695-6E22-4CF6-B2FE-C03DC8312DDC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6944C70-CA61-4F39-AEA6-4268E1ABE207}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6944C70-CA61-4F39-AEA6-4268E1ABE207}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6944C70-CA61-4F39-AEA6-4268E1ABE207}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6944C70-CA61-4F39-AEA6-4268E1ABE207}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8172C406-E77B-44E4-97FD-04B11C9337EA}
+	EndGlobalSection
+EndGlobal

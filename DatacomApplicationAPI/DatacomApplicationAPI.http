@@ -1,0 +1,6 @@
+@DatacomApplicationAPI_HostAddress = http://localhost:5083
+
+GET {{DatacomApplicationAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
